@@ -131,6 +131,16 @@ main{display:flex;flex-direction:column;gap:var(--gap);padding-block:var(--gap)}
 .fields{display:flex;flex-wrap:wrap;gap:8px}
 .fields span{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:4px 12px;font-size:14px;font-weight:500}
 
+/* collab ideas (AI concept images) */
+.ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0;padding:0;list-style:none}
+.ideas figure{position:relative;margin:0;height:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ideas img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ideas figcaption{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px}
+.ideas figcaption b{font-weight:600;font-size:15px;line-height:1.45}
+.ideas figcaption span{font-size:13px;color:var(--soft)}
+.ai-tag{position:absolute;top:10px;left:10px;font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--ink);background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.note{margin-top:12px;font-size:13px;color:var(--soft)}
+
 /* rights */
 .rights{background:var(--card);border-radius:24px;padding:28px;border:1.5px dashed var(--sky-deep);display:flex;flex-direction:column;gap:16px}
 .rights dl{margin:0;display:grid;grid-template-columns:7em 1fr;gap:12px 20px}
@@ -160,6 +170,7 @@ footer.foot .in{padding-block:24px;display:flex;flex-wrap:wrap;justify-content:s
   .story-img{aspect-ratio:4/3}
   .gallery{grid-template-columns:1fr 1fr}
   .two .in{grid-template-columns:1fr}
+  .ideas{grid-template-columns:1fr}
   .rights dl{grid-template-columns:1fr;gap:2px}
   .rights dd{margin-bottom:12px}
   .end .in{grid-template-columns:1fr}
@@ -286,6 +297,22 @@ footer.foot .in{padding-block:24px;display:flex;flex-wrap:wrap;justify-content:s
     </div>
   </section>
 
+  <section id="ideas">
+    <div class="in">
+      <div class="sec-head">
+        <span class="eyebrow">IDEAS</span>
+        <h2>이런 협업을 상상해요</h2>
+        <p class="lead">책상 위에서, 잠들기 전 머리맡에서, 주말 나들이 길에서. 곰댕이가 곁에 있는 모습을 미리 그려 봤어요.</p>
+      </div>
+      <ul class="ideas">
+        <li><figure><img src="img/idea_desk.webp" alt="곰댕이 피규어가 앉은 무선 충전 거치대와 하늘색 곰댕이 텀블러가 놓인 책상" width="960" height="716" loading="lazy"><span class="ai-tag">AI 콘셉트</span><figcaption><b>문구 · 오피스</b><span>무선 충전 거치대, 텀블러, 키캡</span></figcaption></figure></li>
+        <li><figure><img src="img/idea_mist.webp" alt="구름 잠옷을 입고 손전등을 든 곰댕이 피규어와 곰댕이 필로우 미스트" width="960" height="716" loading="lazy"><span class="ai-tag">AI 콘셉트</span><figcaption><b>생활용품 · 리빙</b><span>필로우 미스트, 수면 안대, 잠옷</span></figcaption></figure></li>
+        <li><figure><img src="img/idea_popup.webp" alt="세발자전거를 탄 큰 곰댕이 조형물이 있는 곰댕이 팝업 스토어" width="480" height="360" loading="lazy"><span class="ai-tag">AI 콘셉트</span><figcaption><b>팝업 · 전시</b><span>포토존과 굿즈 판매 공간</span></figcaption></figure></li>
+      </ul>
+      <p class="note">* 생성형 AI로 만든 협업 콘셉트 이미지예요. 아직 판매하지 않는 상품이며, 실제 매장도 아니에요.</p>
+    </div>
+  </section>
+
   <section id="rights">
     <div class="in">
       <div class="rights">
@@ -293,7 +320,7 @@ footer.foot .in{padding-block:24px;display:flex;flex-wrap:wrap;justify-content:s
         <h3>AI 활용 및 권리 안내</h3>
         <dl>
           <dt>원작</dt><dd>캐릭터 디자인(머리와 귀, 얼굴 구성, 2등신 비율, 의상과 색 구성)은 원작자 조혜진이 직접 그린 손그림에서 시작했어요.</dd>
-          <dt>AI 활용</dt><dd>입체 피규어 스타일 이미지와 일부 장면은 원작 그림과 설정을 바탕으로 생성형 AI(Google Gemini)를 활용해 만들었어요. AI는 질감·조명·자세·배경 표현에 쓰였어요.</dd>
+          <dt>AI 활용</dt><dd>입체 피규어 스타일 이미지와 일부 장면은 원작 그림과 설정을 바탕으로 생성형 AI(Google Gemini)를 활용해 만들었어요. AI는 질감·조명·자세·배경 표현에 쓰였어요. '이런 협업을 상상해요'의 상품·매장 이미지는 AI로 만든 콘셉트이고 실제 상품이 아니에요.</dd>
           <dt>권리 보유</dt><dd>곰댕이 캐릭터의 권리는 원작자 조혜진(조스트랫 대표)에게 있으며, 한국저작권위원회 저작권 등록을 진행하고 있어요.</dd>
           <dt>활용 범위</dt><dd>굿즈·콜라보·라이선스 등 상업적 활용은 사전 협의와 계약으로 범위를 정해요.</dd>
         </dl>
